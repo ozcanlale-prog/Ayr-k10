@@ -1,1 +1,2 @@
-# Ayr-k10
+# Ayrık
+Çalışmalara devam ediyoruz.
